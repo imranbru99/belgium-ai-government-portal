@@ -1,0 +1,1069 @@
+{
+  "name": "Belgium",
+  "slug": "belgium",
+  "iso2": "BE",
+  "accent": "#FAE042",
+  "capital": "Brussels",
+  "officialName": "Kingdom of Belgium",
+  "tagline": "Brussels files of the De Wever government, from the eID to the Flemish education ministry",
+  "population": "~11.8 million (2025 estimate)",
+  "departmentsOnline": 16,
+  "languages": [
+    "Dutch",
+    "French",
+    "German"
+  ],
+  "heroVariant": "classic",
+  "valueProps": [
+    "Health is federal under Frank Vandenbroucke; schools are community, not federal",
+    "Justice and the North Sea are one minister, and Beliris sits with the interior",
+    "The eID, MyMinfin, and RIZIV-INAMI are the names on the forms"
+  ],
+  "priorityServices": [
+    "minister-of-health-and-social-affairs",
+    "flemish-ministry-of-education-and-training",
+    "ministry-of-the-wallonia-brussels-federation-for-education",
+    "minister-of-finance-pensions-national-lottery-and-federal-culture-institutions",
+    "minister-of-labour-economy-and-agriculture",
+    "minister-of-foreign-affairs-european-affairs-and-development-cooperation"
+  ],
+  "nationalFocus": "De Wever federal cabinet in Brussels, plus the community education ministries and the eID.",
+  "geo": {
+    "levels": [
+      "Region",
+      "Province",
+      "Municipality"
+    ],
+    "regions": [
+      {
+        "name": "Flanders",
+        "districts": [
+          {
+            "name": "Antwerp",
+            "areas": [
+              "Antwerp",
+              "Ghent"
+            ]
+          },
+          {
+            "name": "Ghent",
+            "areas": [
+              "Ghent",
+              "Antwerp"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Wallonia",
+        "districts": [
+          {
+            "name": "Liège",
+            "areas": [
+              "Liège",
+              "Namur"
+            ]
+          },
+          {
+            "name": "Namur",
+            "areas": [
+              "Namur",
+              "Liège"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Brussels-Capital Region",
+        "districts": [
+          {
+            "name": "City of Brussels",
+            "areas": [
+              "City of Brussels",
+              "Schaerbeek"
+            ]
+          },
+          {
+            "name": "Schaerbeek",
+            "areas": [
+              "Schaerbeek",
+              "City of Brussels"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Flemish Brabant",
+        "districts": [
+          {
+            "name": "Leuven",
+            "areas": [
+              "Leuven",
+              "Halle"
+            ]
+          },
+          {
+            "name": "Halle",
+            "areas": [
+              "Halle",
+              "Leuven"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "West Flanders",
+        "districts": [
+          {
+            "name": "Bruges",
+            "areas": [
+              "Bruges",
+              "Ostend"
+            ]
+          },
+          {
+            "name": "Ostend",
+            "areas": [
+              "Ostend",
+              "Bruges"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "East Flanders",
+        "districts": [
+          {
+            "name": "Ghent",
+            "areas": [
+              "Ghent",
+              "Aalst"
+            ]
+          },
+          {
+            "name": "Aalst",
+            "areas": [
+              "Aalst",
+              "Ghent"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Limburg",
+        "districts": [
+          {
+            "name": "Hasselt",
+            "areas": [
+              "Hasselt",
+              "Genk"
+            ]
+          },
+          {
+            "name": "Genk",
+            "areas": [
+              "Genk",
+              "Hasselt"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Hainaut",
+        "districts": [
+          {
+            "name": "Mons",
+            "areas": [
+              "Mons",
+              "Charleroi"
+            ]
+          },
+          {
+            "name": "Charleroi",
+            "areas": [
+              "Charleroi",
+              "Mons"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Liège Province",
+        "districts": [
+          {
+            "name": "Liège",
+            "areas": [
+              "Liège",
+              "Verviers"
+            ]
+          },
+          {
+            "name": "Verviers",
+            "areas": [
+              "Verviers",
+              "Liège"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Luxembourg Province",
+        "districts": [
+          {
+            "name": "Arlon",
+            "areas": [
+              "Arlon",
+              "Bastogne"
+            ]
+          },
+          {
+            "name": "Bastogne",
+            "areas": [
+              "Bastogne",
+              "Arlon"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Namur Province",
+        "districts": [
+          {
+            "name": "Namur",
+            "areas": [
+              "Namur",
+              "Dinant"
+            ]
+          },
+          {
+            "name": "Dinant",
+            "areas": [
+              "Dinant",
+              "Namur"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Walloon Brabant",
+        "districts": [
+          {
+            "name": "Wavre",
+            "areas": [
+              "Wavre",
+              "Nivelles"
+            ]
+          },
+          {
+            "name": "Nivelles",
+            "areas": [
+              "Nivelles",
+              "Wavre"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "quality": {
+    "unique": true,
+    "featuresComplete": true,
+    "readmeContact": true,
+    "version": 2
+  },
+  "governmentForm": "Federal parliamentary monarchy. The King is head of state. The prime minister leads a federal cabinet that needs the Chamber of Representatives. Communities, not the federal government, run education.",
+  "executive": "Verified 2 December 2026: King Philippe; Prime Minister Bart De Wever (N-VA), sworn on 3 February 2025 at the head of the Arizona coalition of N-VA, MR, Les Engagés, Vooruit, and CD&V. Frank Vandenbroucke holds health and social affairs. Jan Jambon holds finance. There is no federal education minister.",
+  "repoDescription": "Belgium portal for Bart De Wever's Brussels cabinet: the eID, RIZIV-INAMI, and the Flemish education ministry beside the federal desks. By Imran Ahmed.",
+  "sources": [
+    "https://en.wikipedia.org/wiki/De_Wever_government",
+    "https://en.wikipedia.org/wiki/List_of_current_heads_of_state_and_government"
+  ],
+  "ministries": [
+    {
+      "slug": "minister-of-health-and-social-affairs",
+      "name": "Minister of Health and Social Affairs",
+      "description": "Frank Vandenbroucke is deputy prime minister and minister of health and social affairs. Sickness funds and RIZIV-INAMI sit under this federal desk.",
+      "icon": "HeartPulse",
+      "accent": "#0F766E",
+      "services": [
+        {
+          "name": "Mutuality affiliation",
+          "description": "Mutuality affiliation is filed with Minister of Health and Social Affairs. Frank Vandenbroucke is deputy prime minister and minister of health and social affairs. Sickness funds and RIZIV-INAMI sit under this federal desk."
+        },
+        {
+          "name": "RIZIV-INAMI certificate",
+          "description": "RIZIV-INAMI certificate is filed with Minister of Health and Social Affairs. Frank Vandenbroucke is deputy prime minister and minister of health and social affairs. Sickness funds and RIZIV-INAMI sit under this federal desk."
+        },
+        {
+          "name": "Hospital insurance query",
+          "description": "Hospital insurance query is filed with Minister of Health and Social Affairs. Frank Vandenbroucke is deputy prime minister and minister of health and social affairs. Sickness funds and RIZIV-INAMI sit under this federal desk."
+        }
+      ],
+      "commonIssues": [
+        "The Belgian eID spelling does not match the Mutuality affiliation file, so Minister of Health and Social Affairs sends the applicant back.",
+        "RIZIV-INAMI certificate slots in Brussels fill first, while the district counter for the same file is only open on published mornings.",
+        "A payment receipt for Hospital insurance query was issued without the stamp Minister of Health and Social Affairs requires before the file can move."
+      ],
+      "documentTips": [
+        "Bring the original Belgian eID. Minister of Health and Social Affairs will not open a Mutuality affiliation file from a phone photo alone.",
+        "Keep the stamped receipt for RIZIV-INAMI certificate with the Belgian eID until Minister of Health and Social Affairs marks the request closed."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Mutuality affiliation",
+          "steps": [
+            {
+              "title": "Confirm you are in the right queue for Mutuality affiliation",
+              "body": "Frank Vandenbroucke is deputy prime minister and minister of health and social affairs. Sickness funds and RIZIV-INAMI sit under this federal desk. Start at the desk named on the receipt, not a neighbouring directorate."
+            },
+            {
+              "title": "Match the Belgian eID to the form",
+              "body": "The name and number on the Belgian eID must match the Mutuality affiliation form exactly. Correct the civil record first if they differ."
+            },
+            {
+              "title": "Leave with a stamped receipt",
+              "body": "Ask the clerk to stamp the Mutuality affiliation receipt before you leave Brussels. Photograph it only after the stamp is on the paper."
+            }
+          ]
+        }
+      ],
+      "role": "health"
+    },
+    {
+      "slug": "flemish-ministry-of-education-and-training",
+      "name": "Flemish Ministry of Education and Training",
+      "description": "Education is a community power. Dutch-speaking schools are the Flemish Ministry of Education and Training, not a federal minister.",
+      "icon": "GraduationCap",
+      "accent": "#1D4ED8",
+      "services": [
+        {
+          "name": "Flemish school enrolment",
+          "description": "Flemish school enrolment is filed with Flemish Ministry of Education and Training. Education is a community power. Dutch-speaking schools are the Flemish Ministry of Education and Training, not a federal minister."
+        },
+        {
+          "name": "Diploma recognition",
+          "description": "Diploma recognition is filed with Flemish Ministry of Education and Training. Education is a community power. Dutch-speaking schools are the Flemish Ministry of Education and Training, not a federal minister."
+        },
+        {
+          "name": "Teacher appointment",
+          "description": "Teacher appointment is filed with Flemish Ministry of Education and Training. Education is a community power. Dutch-speaking schools are the Flemish Ministry of Education and Training, not a federal minister."
+        }
+      ],
+      "commonIssues": [
+        "The Belgian eID spelling does not match the Flemish school enrolment file, so Flemish Ministry of Education and Training sends the applicant back.",
+        "Diploma recognition slots in Brussels fill first, while the district counter for the same file is only open on published mornings.",
+        "A payment receipt for Teacher appointment was issued without the stamp Flemish Ministry of Education and Training requires before the file can move."
+      ],
+      "documentTips": [
+        "Bring the original Belgian eID. Flemish Ministry of Education and Training will not open a Flemish school enrolment file from a phone photo alone.",
+        "Keep the stamped receipt for Diploma recognition with the Belgian eID until Flemish Ministry of Education and Training marks the request closed."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Flemish school enrolment",
+          "steps": [
+            {
+              "title": "Confirm you are in the right queue for Flemish school enrolment",
+              "body": "Education is a community power. Dutch-speaking schools are the Flemish Ministry of Education and Training, not a federal minister. Start at the desk named on the receipt, not a neighbouring directorate."
+            },
+            {
+              "title": "Match the Belgian eID to the form",
+              "body": "The name and number on the Belgian eID must match the Flemish school enrolment form exactly. Correct the civil record first if they differ."
+            },
+            {
+              "title": "Leave with a stamped receipt",
+              "body": "Ask the clerk to stamp the Flemish school enrolment receipt before you leave Brussels. Photograph it only after the stamp is on the paper."
+            }
+          ]
+        }
+      ],
+      "role": "education"
+    },
+    {
+      "slug": "ministry-of-the-wallonia-brussels-federation-for-education",
+      "name": "Ministry of the Wallonia-Brussels Federation for Education",
+      "description": "French-speaking schools are the Wallonia-Brussels Federation. This desk is listed beside the federal cabinet because Belgium has no federal education minister.",
+      "icon": "BookOpen",
+      "accent": "#1E3A8A",
+      "services": [
+        {
+          "name": "Fédération Wallonie-Bruxelles enrolment",
+          "description": "Fédération Wallonie-Bruxelles enrolment is filed with Ministry of the Wallonia-Brussels Federation for Education. French-speaking schools are the Wallonia-Brussels Federation. This desk is listed beside the federal cabinet because Belgium has no federal education minister."
+        },
+        {
+          "name": "CEB certificate",
+          "description": "CEB certificate is filed with Ministry of the Wallonia-Brussels Federation for Education. French-speaking schools are the Wallonia-Brussels Federation. This desk is listed beside the federal cabinet because Belgium has no federal education minister."
+        },
+        {
+          "name": "School inspection note",
+          "description": "School inspection note is filed with Ministry of the Wallonia-Brussels Federation for Education. French-speaking schools are the Wallonia-Brussels Federation. This desk is listed beside the federal cabinet because Belgium has no federal education minister."
+        }
+      ],
+      "commonIssues": [
+        "The Belgian eID spelling does not match the Fédération Wallonie-Bruxelles enrolment file, so Ministry of the Wallonia-Brussels Federation for Education sends the applicant back.",
+        "CEB certificate slots in Brussels fill first, while the district counter for the same file is only open on published mornings.",
+        "A payment receipt for School inspection note was issued without the stamp Ministry of the Wallonia-Brussels Federation for Education requires before the file can move."
+      ],
+      "documentTips": [
+        "Bring the original Belgian eID. Ministry of the Wallonia-Brussels Federation for Education will not open a Fédération Wallonie-Bruxelles enrolment file from a phone photo alone.",
+        "Keep the stamped receipt for CEB certificate with the Belgian eID until Ministry of the Wallonia-Brussels Federation for Education marks the request closed."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Fédération Wallonie-Bruxelles enrolment",
+          "steps": [
+            {
+              "title": "Confirm you are in the right queue for Fédération Wallonie-Bruxelles enrolment",
+              "body": "French-speaking schools are the Wallonia-Brussels Federation. This desk is listed beside the federal cabinet because Belgium has no federal education minister. Start at the desk named on the receipt, not a neighbouring directorate."
+            },
+            {
+              "title": "Match the Belgian eID to the form",
+              "body": "The name and number on the Belgian eID must match the Fédération Wallonie-Bruxelles enrolment form exactly. Correct the civil record first if they differ."
+            },
+            {
+              "title": "Leave with a stamped receipt",
+              "body": "Ask the clerk to stamp the Fédération Wallonie-Bruxelles enrolment receipt before you leave Brussels. Photograph it only after the stamp is on the paper."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "minister-of-finance-pensions-national-lottery-and-federal-culture-institutions",
+      "name": "Minister of Finance, Pensions, National Lottery and Federal Culture Institutions",
+      "description": "Jan Jambon holds finance, pensions, the national lottery, and federal cultural institutions. MyMinfin is the tax counter.",
+      "icon": "Banknote",
+      "accent": "#B45309",
+      "services": [
+        {
+          "name": "MyMinfin return",
+          "description": "MyMinfin return is filed with Minister of Finance, Pensions, National Lottery and Federal Culture Institutions. Jan Jambon holds finance, pensions, the national lottery, and federal cultural institutions. MyMinfin is the tax counter."
+        },
+        {
+          "name": "Pension file",
+          "description": "Pension file is filed with Minister of Finance, Pensions, National Lottery and Federal Culture Institutions. Jan Jambon holds finance, pensions, the national lottery, and federal cultural institutions. MyMinfin is the tax counter."
+        },
+        {
+          "name": "National lottery licence query",
+          "description": "National lottery licence query is filed with Minister of Finance, Pensions, National Lottery and Federal Culture Institutions. Jan Jambon holds finance, pensions, the national lottery, and federal cultural institutions. MyMinfin is the tax counter."
+        }
+      ],
+      "commonIssues": [
+        "The Belgian eID spelling does not match the MyMinfin return file, so Minister of Finance, Pensions, National Lottery and Federal Culture Institutions sends the applicant back.",
+        "Pension file slots in Brussels fill first, while the district counter for the same file is only open on published mornings.",
+        "A payment receipt for National lottery licence query was issued without the stamp Minister of Finance, Pensions, National Lottery and Federal Culture Institutions requires before the file can move."
+      ],
+      "documentTips": [
+        "Bring the original Belgian eID. Minister of Finance, Pensions, National Lottery and Federal Culture Institutions will not open a MyMinfin return file from a phone photo alone.",
+        "Keep the stamped receipt for Pension file with the Belgian eID until Minister of Finance, Pensions, National Lottery and Federal Culture Institutions marks the request closed."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File MyMinfin return",
+          "steps": [
+            {
+              "title": "Confirm you are in the right queue for MyMinfin return",
+              "body": "Jan Jambon holds finance, pensions, the national lottery, and federal cultural institutions. MyMinfin is the tax counter. Start at the desk named on the receipt, not a neighbouring directorate."
+            },
+            {
+              "title": "Match the Belgian eID to the form",
+              "body": "The name and number on the Belgian eID must match the MyMinfin return form exactly. Correct the civil record first if they differ."
+            },
+            {
+              "title": "Leave with a stamped receipt",
+              "body": "Ask the clerk to stamp the MyMinfin return receipt before you leave Brussels. Photograph it only after the stamp is on the paper."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "minister-of-labour-economy-and-agriculture",
+      "name": "Minister of Labour, Economy and Agriculture",
+      "description": "David Clarinval holds labour, economy, and agriculture in one federal portfolio.",
+      "icon": "Wheat",
+      "accent": "#3F6212",
+      "services": [
+        {
+          "name": "Labour complaint",
+          "description": "Labour complaint is filed with Minister of Labour, Economy and Agriculture. David Clarinval holds labour, economy, and agriculture in one federal portfolio."
+        },
+        {
+          "name": "Farm registration",
+          "description": "Farm registration is filed with Minister of Labour, Economy and Agriculture. David Clarinval holds labour, economy, and agriculture in one federal portfolio."
+        },
+        {
+          "name": "Economy licence query",
+          "description": "Economy licence query is filed with Minister of Labour, Economy and Agriculture. David Clarinval holds labour, economy, and agriculture in one federal portfolio."
+        }
+      ],
+      "commonIssues": [
+        "The Belgian eID spelling does not match the Labour complaint file, so Minister of Labour, Economy and Agriculture sends the applicant back.",
+        "Farm registration slots in Brussels fill first, while the district counter for the same file is only open on published mornings.",
+        "A payment receipt for Economy licence query was issued without the stamp Minister of Labour, Economy and Agriculture requires before the file can move."
+      ],
+      "documentTips": [
+        "Bring the original Belgian eID. Minister of Labour, Economy and Agriculture will not open a Labour complaint file from a phone photo alone.",
+        "Keep the stamped receipt for Farm registration with the Belgian eID until Minister of Labour, Economy and Agriculture marks the request closed."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Labour complaint",
+          "steps": [
+            {
+              "title": "Confirm you are in the right queue for Labour complaint",
+              "body": "David Clarinval holds labour, economy, and agriculture in one federal portfolio. Start at the desk named on the receipt, not a neighbouring directorate."
+            },
+            {
+              "title": "Match the Belgian eID to the form",
+              "body": "The name and number on the Belgian eID must match the Labour complaint form exactly. Correct the civil record first if they differ."
+            },
+            {
+              "title": "Leave with a stamped receipt",
+              "body": "Ask the clerk to stamp the Labour complaint receipt before you leave Brussels. Photograph it only after the stamp is on the paper."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "minister-of-foreign-affairs-european-affairs-and-development-cooperation",
+      "name": "Minister of Foreign Affairs, European Affairs and Development Cooperation",
+      "description": "Maxime Prévot holds foreign affairs, European affairs, and development cooperation.",
+      "icon": "Globe",
+      "accent": "#1E3A8A",
+      "services": [
+        {
+          "name": "Consular registration",
+          "description": "Consular registration is filed with Minister of Foreign Affairs, European Affairs and Development Cooperation. Maxime Prévot holds foreign affairs, European affairs, and development cooperation."
+        },
+        {
+          "name": "Passport application",
+          "description": "Passport application is filed with Minister of Foreign Affairs, European Affairs and Development Cooperation. Maxime Prévot holds foreign affairs, European affairs, and development cooperation."
+        },
+        {
+          "name": "EU enquiry",
+          "description": "EU enquiry is filed with Minister of Foreign Affairs, European Affairs and Development Cooperation. Maxime Prévot holds foreign affairs, European affairs, and development cooperation."
+        }
+      ],
+      "commonIssues": [
+        "The Belgian eID spelling does not match the Consular registration file, so Minister of Foreign Affairs, European Affairs and Development Cooperation sends the applicant back.",
+        "Passport application slots in Brussels fill first, while the district counter for the same file is only open on published mornings.",
+        "A payment receipt for EU enquiry was issued without the stamp Minister of Foreign Affairs, European Affairs and Development Cooperation requires before the file can move."
+      ],
+      "documentTips": [
+        "Bring the original Belgian eID. Minister of Foreign Affairs, European Affairs and Development Cooperation will not open a Consular registration file from a phone photo alone.",
+        "Keep the stamped receipt for Passport application with the Belgian eID until Minister of Foreign Affairs, European Affairs and Development Cooperation marks the request closed."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Consular registration",
+          "steps": [
+            {
+              "title": "Confirm you are in the right queue for Consular registration",
+              "body": "Maxime Prévot holds foreign affairs, European affairs, and development cooperation. Start at the desk named on the receipt, not a neighbouring directorate."
+            },
+            {
+              "title": "Match the Belgian eID to the form",
+              "body": "The name and number on the Belgian eID must match the Consular registration form exactly. Correct the civil record first if they differ."
+            },
+            {
+              "title": "Leave with a stamped receipt",
+              "body": "Ask the clerk to stamp the Consular registration receipt before you leave Brussels. Photograph it only after the stamp is on the paper."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "minister-of-budget-and-administrative-simplification",
+      "name": "Minister of Budget and Administrative Simplification",
+      "description": "Vincent Van Peteghem holds the budget and administrative simplification, separate from finance.",
+      "icon": "Receipt",
+      "accent": "#92400E",
+      "services": [
+        {
+          "name": "Budget extract",
+          "description": "Budget extract is filed with Minister of Budget and Administrative Simplification. Vincent Van Peteghem holds the budget and administrative simplification, separate from finance."
+        },
+        {
+          "name": "Simplification complaint",
+          "description": "Simplification complaint is filed with Minister of Budget and Administrative Simplification. Vincent Van Peteghem holds the budget and administrative simplification, separate from finance."
+        },
+        {
+          "name": "Federal account query",
+          "description": "Federal account query is filed with Minister of Budget and Administrative Simplification. Vincent Van Peteghem holds the budget and administrative simplification, separate from finance."
+        }
+      ],
+      "commonIssues": [
+        "The Belgian eID spelling does not match the Budget extract file, so Minister of Budget and Administrative Simplification sends the applicant back.",
+        "Simplification complaint slots in Brussels fill first, while the district counter for the same file is only open on published mornings.",
+        "A payment receipt for Federal account query was issued without the stamp Minister of Budget and Administrative Simplification requires before the file can move."
+      ],
+      "documentTips": [
+        "Bring the original Belgian eID. Minister of Budget and Administrative Simplification will not open a Budget extract file from a phone photo alone.",
+        "Keep the stamped receipt for Simplification complaint with the Belgian eID until Minister of Budget and Administrative Simplification marks the request closed."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Budget extract",
+          "steps": [
+            {
+              "title": "Confirm you are in the right queue for Budget extract",
+              "body": "Vincent Van Peteghem holds the budget and administrative simplification, separate from finance. Start at the desk named on the receipt, not a neighbouring directorate."
+            },
+            {
+              "title": "Match the Belgian eID to the form",
+              "body": "The name and number on the Belgian eID must match the Budget extract form exactly. Correct the civil record first if they differ."
+            },
+            {
+              "title": "Leave with a stamped receipt",
+              "body": "Ask the clerk to stamp the Budget extract receipt before you leave Brussels. Photograph it only after the stamp is on the paper."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "minister-of-defence-and-foreign-trade",
+      "name": "Minister of Defence and Foreign Trade",
+      "description": "Theo Francken holds defence and foreign trade together. Residents open the file in Brussels and must show the Belgian eID.",
+      "icon": "Shield",
+      "accent": "#44403C",
+      "services": [
+        {
+          "name": "Military service note",
+          "description": "Military service note is filed with Minister of Defence and Foreign Trade. Theo Francken holds defence and foreign trade together. Residents open the file in Brussels and must show the Belgian eID."
+        },
+        {
+          "name": "Defence clearance",
+          "description": "Defence clearance is filed with Minister of Defence and Foreign Trade. Theo Francken holds defence and foreign trade together. Residents open the file in Brussels and must show the Belgian eID."
+        },
+        {
+          "name": "Export licence pointer",
+          "description": "Export licence pointer is filed with Minister of Defence and Foreign Trade. Theo Francken holds defence and foreign trade together. Residents open the file in Brussels and must show the Belgian eID."
+        }
+      ],
+      "commonIssues": [
+        "The Belgian eID spelling does not match the Military service note file, so Minister of Defence and Foreign Trade sends the applicant back.",
+        "Defence clearance slots in Brussels fill first, while the district counter for the same file is only open on published mornings.",
+        "A payment receipt for Export licence pointer was issued without the stamp Minister of Defence and Foreign Trade requires before the file can move."
+      ],
+      "documentTips": [
+        "Bring the original Belgian eID. Minister of Defence and Foreign Trade will not open a Military service note file from a phone photo alone.",
+        "Keep the stamped receipt for Defence clearance with the Belgian eID until Minister of Defence and Foreign Trade marks the request closed."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Military service note",
+          "steps": [
+            {
+              "title": "Confirm you are in the right queue for Military service note",
+              "body": "Theo Francken holds defence and foreign trade together. Residents open the file in Brussels and must show the Belgian eID. Start at the desk named on the receipt, not a neighbouring directorate."
+            },
+            {
+              "title": "Match the Belgian eID to the form",
+              "body": "The name and number on the Belgian eID must match the Military service note form exactly. Correct the civil record first if they differ."
+            },
+            {
+              "title": "Leave with a stamped receipt",
+              "body": "Ask the clerk to stamp the Military service note receipt before you leave Brussels. Photograph it only after the stamp is on the paper."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "minister-of-asylum-migration-integration-and-urban-policy",
+      "name": "Minister of Asylum, Migration, Integration and Urban Policy",
+      "description": "Anneleen Van Bossuyt holds asylum, migration, integration, and urban policy. Residents open the file in Brussels and must show the Belgian eID.",
+      "icon": "Users",
+      "accent": "#7F1D1D",
+      "services": [
+        {
+          "name": "Residence card query",
+          "description": "Residence card query is filed with Minister of Asylum, Migration, Integration and Urban Policy. Anneleen Van Bossuyt holds asylum, migration, integration, and urban policy. Residents open the file in Brussels and must show the Belgian eID."
+        },
+        {
+          "name": "Asylum file status",
+          "description": "Asylum file status is filed with Minister of Asylum, Migration, Integration and Urban Policy. Anneleen Van Bossuyt holds asylum, migration, integration, and urban policy. Residents open the file in Brussels and must show the Belgian eID."
+        },
+        {
+          "name": "Integration course",
+          "description": "Integration course is filed with Minister of Asylum, Migration, Integration and Urban Policy. Anneleen Van Bossuyt holds asylum, migration, integration, and urban policy. Residents open the file in Brussels and must show the Belgian eID."
+        }
+      ],
+      "commonIssues": [
+        "The Belgian eID spelling does not match the Residence card query file, so Minister of Asylum, Migration, Integration and Urban Policy sends the applicant back.",
+        "Asylum file status slots in Brussels fill first, while the district counter for the same file is only open on published mornings.",
+        "A payment receipt for Integration course was issued without the stamp Minister of Asylum, Migration, Integration and Urban Policy requires before the file can move."
+      ],
+      "documentTips": [
+        "Bring the original Belgian eID. Minister of Asylum, Migration, Integration and Urban Policy will not open a Residence card query file from a phone photo alone.",
+        "Keep the stamped receipt for Asylum file status with the Belgian eID until Minister of Asylum, Migration, Integration and Urban Policy marks the request closed."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Residence card query",
+          "steps": [
+            {
+              "title": "Confirm you are in the right queue for Residence card query",
+              "body": "Anneleen Van Bossuyt holds asylum, migration, integration, and urban policy. Residents open the file in Brussels and must show the Belgian eID. Start at the desk named on the receipt, not a neighbouring directorate."
+            },
+            {
+              "title": "Match the Belgian eID to the form",
+              "body": "The name and number on the Belgian eID must match the Residence card query form exactly. Correct the civil record first if they differ."
+            },
+            {
+              "title": "Leave with a stamped receipt",
+              "body": "Ask the clerk to stamp the Residence card query receipt before you leave Brussels. Photograph it only after the stamp is on the paper."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "minister-of-the-interior-and-beliris",
+      "name": "Minister of the Interior and Beliris",
+      "description": "Bernard Quintin holds the interior and Beliris, the federal cooperation programme for Brussels.",
+      "icon": "Landmark",
+      "accent": "#0F172A",
+      "services": [
+        {
+          "name": "eID renewal",
+          "description": "eID renewal is filed with Minister of the Interior and Beliris. Bernard Quintin holds the interior and Beliris, the federal cooperation programme for Brussels."
+        },
+        {
+          "name": "Beliris project query",
+          "description": "Beliris project query is filed with Minister of the Interior and Beliris. Bernard Quintin holds the interior and Beliris, the federal cooperation programme for Brussels."
+        },
+        {
+          "name": "Police clearance",
+          "description": "Police clearance is filed with Minister of the Interior and Beliris. Bernard Quintin holds the interior and Beliris, the federal cooperation programme for Brussels."
+        }
+      ],
+      "commonIssues": [
+        "The Belgian eID spelling does not match the eID renewal file, so Minister of the Interior and Beliris sends the applicant back.",
+        "Beliris project query slots in Brussels fill first, while the district counter for the same file is only open on published mornings.",
+        "A payment receipt for Police clearance was issued without the stamp Minister of the Interior and Beliris requires before the file can move."
+      ],
+      "documentTips": [
+        "Bring the original Belgian eID. Minister of the Interior and Beliris will not open a eID renewal file from a phone photo alone.",
+        "Keep the stamped receipt for Beliris project query with the Belgian eID until Minister of the Interior and Beliris marks the request closed."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File eID renewal",
+          "steps": [
+            {
+              "title": "Confirm you are in the right queue for eID renewal",
+              "body": "Bernard Quintin holds the interior and Beliris, the federal cooperation programme for Brussels. Start at the desk named on the receipt, not a neighbouring directorate."
+            },
+            {
+              "title": "Match the Belgian eID to the form",
+              "body": "The name and number on the Belgian eID must match the eID renewal form exactly. Correct the civil record first if they differ."
+            },
+            {
+              "title": "Leave with a stamped receipt",
+              "body": "Ask the clerk to stamp the eID renewal receipt before you leave Brussels. Photograph it only after the stamp is on the paper."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "minister-of-the-middle-class-self-employed-and-smes",
+      "name": "Minister of the Middle Class, Self-Employed and SMEs",
+      "description": "Eléonore Simonet holds the middle class, the self-employed, and SMEs. The Crossroads Bank for Enterprises is the register people mean.",
+      "icon": "Briefcase",
+      "accent": "#9A3412",
+      "services": [
+        {
+          "name": "CBE extract",
+          "description": "CBE extract is filed with Minister of the Middle Class, Self-Employed and SMEs. Eléonore Simonet holds the middle class, the self-employed, and SMEs. The Crossroads Bank for Enterprises is the register people mean."
+        },
+        {
+          "name": "Self-employed affiliation",
+          "description": "Self-employed affiliation is filed with Minister of the Middle Class, Self-Employed and SMEs. Eléonore Simonet holds the middle class, the self-employed, and SMEs. The Crossroads Bank for Enterprises is the register people mean."
+        },
+        {
+          "name": "SME grant query",
+          "description": "SME grant query is filed with Minister of the Middle Class, Self-Employed and SMEs. Eléonore Simonet holds the middle class, the self-employed, and SMEs. The Crossroads Bank for Enterprises is the register people mean."
+        }
+      ],
+      "commonIssues": [
+        "The Belgian eID spelling does not match the CBE extract file, so Minister of the Middle Class, Self-Employed and SMEs sends the applicant back.",
+        "Self-employed affiliation slots in Brussels fill first, while the district counter for the same file is only open on published mornings.",
+        "A payment receipt for SME grant query was issued without the stamp Minister of the Middle Class, Self-Employed and SMEs requires before the file can move."
+      ],
+      "documentTips": [
+        "Bring the original Belgian eID. Minister of the Middle Class, Self-Employed and SMEs will not open a CBE extract file from a phone photo alone.",
+        "Keep the stamped receipt for Self-employed affiliation with the Belgian eID until Minister of the Middle Class, Self-Employed and SMEs marks the request closed."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File CBE extract",
+          "steps": [
+            {
+              "title": "Confirm you are in the right queue for CBE extract",
+              "body": "Eléonore Simonet holds the middle class, the self-employed, and SMEs. The Crossroads Bank for Enterprises is the register people mean. Start at the desk named on the receipt, not a neighbouring directorate."
+            },
+            {
+              "title": "Match the Belgian eID to the form",
+              "body": "The name and number on the Belgian eID must match the CBE extract form exactly. Correct the civil record first if they differ."
+            },
+            {
+              "title": "Leave with a stamped receipt",
+              "body": "Ask the clerk to stamp the CBE extract receipt before you leave Brussels. Photograph it only after the stamp is on the paper."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "minister-of-energy",
+      "name": "Minister of Energy",
+      "description": "Mathieu Bihet is minister of energy. Residents open the file in Brussels and must show the Belgian eID.",
+      "icon": "Zap",
+      "accent": "#A16207",
+      "services": [
+        {
+          "name": "Energy contract query",
+          "description": "Energy contract query is filed with Minister of Energy. Mathieu Bihet is minister of energy. Residents open the file in Brussels and must show the Belgian eID."
+        },
+        {
+          "name": "Grid complaint",
+          "description": "Grid complaint is filed with Minister of Energy. Mathieu Bihet is minister of energy. Residents open the file in Brussels and must show the Belgian eID."
+        },
+        {
+          "name": "Energy permit",
+          "description": "Energy permit is filed with Minister of Energy. Mathieu Bihet is minister of energy. Residents open the file in Brussels and must show the Belgian eID."
+        }
+      ],
+      "commonIssues": [
+        "The Belgian eID spelling does not match the Energy contract query file, so Minister of Energy sends the applicant back.",
+        "Grid complaint slots in Brussels fill first, while the district counter for the same file is only open on published mornings.",
+        "A payment receipt for Energy permit was issued without the stamp Minister of Energy requires before the file can move."
+      ],
+      "documentTips": [
+        "Bring the original Belgian eID. Minister of Energy will not open a Energy contract query file from a phone photo alone.",
+        "Keep the stamped receipt for Grid complaint with the Belgian eID until Minister of Energy marks the request closed."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Energy contract query",
+          "steps": [
+            {
+              "title": "Confirm you are in the right queue for Energy contract query",
+              "body": "Mathieu Bihet is minister of energy. Residents open the file in Brussels and must show the Belgian eID. Start at the desk named on the receipt, not a neighbouring directorate."
+            },
+            {
+              "title": "Match the Belgian eID to the form",
+              "body": "The name and number on the Belgian eID must match the Energy contract query form exactly. Correct the civil record first if they differ."
+            },
+            {
+              "title": "Leave with a stamped receipt",
+              "body": "Ask the clerk to stamp the Energy contract query receipt before you leave Brussels. Photograph it only after the stamp is on the paper."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "minister-of-mobility-climate-and-ecological-transition",
+      "name": "Minister of Mobility, Climate and Ecological Transition",
+      "description": "Jean-Luc Crucke holds mobility, climate, and ecological transition. Residents open the file in Brussels and must show the Belgian eID.",
+      "icon": "Train",
+      "accent": "#166534",
+      "services": [
+        {
+          "name": "SNCB complaint",
+          "description": "SNCB complaint is filed with Minister of Mobility, Climate and Ecological Transition. Jean-Luc Crucke holds mobility, climate, and ecological transition. Residents open the file in Brussels and must show the Belgian eID."
+        },
+        {
+          "name": "Driving licence",
+          "description": "Driving licence is filed with Minister of Mobility, Climate and Ecological Transition. Jean-Luc Crucke holds mobility, climate, and ecological transition. Residents open the file in Brussels and must show the Belgian eID."
+        },
+        {
+          "name": "Climate project query",
+          "description": "Climate project query is filed with Minister of Mobility, Climate and Ecological Transition. Jean-Luc Crucke holds mobility, climate, and ecological transition. Residents open the file in Brussels and must show the Belgian eID."
+        }
+      ],
+      "commonIssues": [
+        "The Belgian eID spelling does not match the SNCB complaint file, so Minister of Mobility, Climate and Ecological Transition sends the applicant back.",
+        "Driving licence slots in Brussels fill first, while the district counter for the same file is only open on published mornings.",
+        "A payment receipt for Climate project query was issued without the stamp Minister of Mobility, Climate and Ecological Transition requires before the file can move."
+      ],
+      "documentTips": [
+        "Bring the original Belgian eID. Minister of Mobility, Climate and Ecological Transition will not open a SNCB complaint file from a phone photo alone.",
+        "Keep the stamped receipt for Driving licence with the Belgian eID until Minister of Mobility, Climate and Ecological Transition marks the request closed."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File SNCB complaint",
+          "steps": [
+            {
+              "title": "Confirm you are in the right queue for SNCB complaint",
+              "body": "Jean-Luc Crucke holds mobility, climate, and ecological transition. Residents open the file in Brussels and must show the Belgian eID. Start at the desk named on the receipt, not a neighbouring directorate."
+            },
+            {
+              "title": "Match the Belgian eID to the form",
+              "body": "The name and number on the Belgian eID must match the SNCB complaint form exactly. Correct the civil record first if they differ."
+            },
+            {
+              "title": "Leave with a stamped receipt",
+              "body": "Ask the clerk to stamp the SNCB complaint receipt before you leave Brussels. Photograph it only after the stamp is on the paper."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "minister-of-public-modernisation-civil-service-public-enterprises-digitisation-a",
+      "name": "Minister of Public Modernisation, Civil Service, Public Enterprises, Digitisation and Buildings Administration",
+      "description": "Vanessa Matz holds public modernisation, the civil service, public enterprises, digitisation, and the buildings administration.",
+      "icon": "Building2",
+      "accent": "#6D28D9",
+      "services": [
+        {
+          "name": "Civil service record",
+          "description": "Civil service record is filed with Minister of Public Modernisation, Civil Service, Public Enterprises, Digitisation and Buildings Administration. Vanessa Matz holds public modernisation, the civil service, public enterprises, digitisation, and the buildings administration."
+        },
+        {
+          "name": "Digital service account",
+          "description": "Digital service account is filed with Minister of Public Modernisation, Civil Service, Public Enterprises, Digitisation and Buildings Administration. Vanessa Matz holds public modernisation, the civil service, public enterprises, digitisation, and the buildings administration."
+        },
+        {
+          "name": "Federal building permit",
+          "description": "Federal building permit is filed with Minister of Public Modernisation, Civil Service, Public Enterprises, Digitisation and Buildings Administration. Vanessa Matz holds public modernisation, the civil service, public enterprises, digitisation, and the buildings administration."
+        }
+      ],
+      "commonIssues": [
+        "The Belgian eID spelling does not match the Civil service record file, so Minister of Public Modernisation, Civil Service, Public Enterprises, Digitisation and Buildings Administration sends the applicant back.",
+        "Digital service account slots in Brussels fill first, while the district counter for the same file is only open on published mornings.",
+        "A payment receipt for Federal building permit was issued without the stamp Minister of Public Modernisation, Civil Service, Public Enterprises, Digitisation and Buildings Administration requires before the file can move."
+      ],
+      "documentTips": [
+        "Bring the original Belgian eID. Minister of Public Modernisation, Civil Service, Public Enterprises, Digitisation and Buildings Administration will not open a Civil service record file from a phone photo alone.",
+        "Keep the stamped receipt for Digital service account with the Belgian eID until Minister of Public Modernisation, Civil Service, Public Enterprises, Digitisation and Buildings Administration marks the request closed."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Civil service record",
+          "steps": [
+            {
+              "title": "Confirm you are in the right queue for Civil service record",
+              "body": "Vanessa Matz holds public modernisation, the civil service, public enterprises, digitisation, and the buildings administration. Start at the desk named on the receipt, not a neighbouring directorate."
+            },
+            {
+              "title": "Match the Belgian eID to the form",
+              "body": "The name and number on the Belgian eID must match the Civil service record form exactly. Correct the civil record first if they differ."
+            },
+            {
+              "title": "Leave with a stamped receipt",
+              "body": "Ask the clerk to stamp the Civil service record receipt before you leave Brussels. Photograph it only after the stamp is on the paper."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "minister-of-consumer-affairs-social-fraud-and-equal-opportunities",
+      "name": "Minister of Consumer Affairs, Social Fraud and Equal Opportunities",
+      "description": "Rob Beenders holds consumer affairs, social fraud, and equal opportunities. Residents open the file in Brussels and must show the Belgian eID.",
+      "icon": "Scale",
+      "accent": "#9D174D",
+      "services": [
+        {
+          "name": "Consumer complaint",
+          "description": "Consumer complaint is filed with Minister of Consumer Affairs, Social Fraud and Equal Opportunities. Rob Beenders holds consumer affairs, social fraud, and equal opportunities. Residents open the file in Brussels and must show the Belgian eID."
+        },
+        {
+          "name": "Social fraud report",
+          "description": "Social fraud report is filed with Minister of Consumer Affairs, Social Fraud and Equal Opportunities. Rob Beenders holds consumer affairs, social fraud, and equal opportunities. Residents open the file in Brussels and must show the Belgian eID."
+        },
+        {
+          "name": "Equal opportunities file",
+          "description": "Equal opportunities file is filed with Minister of Consumer Affairs, Social Fraud and Equal Opportunities. Rob Beenders holds consumer affairs, social fraud, and equal opportunities. Residents open the file in Brussels and must show the Belgian eID."
+        }
+      ],
+      "commonIssues": [
+        "The Belgian eID spelling does not match the Consumer complaint file, so Minister of Consumer Affairs, Social Fraud and Equal Opportunities sends the applicant back.",
+        "Social fraud report slots in Brussels fill first, while the district counter for the same file is only open on published mornings.",
+        "A payment receipt for Equal opportunities file was issued without the stamp Minister of Consumer Affairs, Social Fraud and Equal Opportunities requires before the file can move."
+      ],
+      "documentTips": [
+        "Bring the original Belgian eID. Minister of Consumer Affairs, Social Fraud and Equal Opportunities will not open a Consumer complaint file from a phone photo alone.",
+        "Keep the stamped receipt for Social fraud report with the Belgian eID until Minister of Consumer Affairs, Social Fraud and Equal Opportunities marks the request closed."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Consumer complaint",
+          "steps": [
+            {
+              "title": "Confirm you are in the right queue for Consumer complaint",
+              "body": "Rob Beenders holds consumer affairs, social fraud, and equal opportunities. Residents open the file in Brussels and must show the Belgian eID. Start at the desk named on the receipt, not a neighbouring directorate."
+            },
+            {
+              "title": "Match the Belgian eID to the form",
+              "body": "The name and number on the Belgian eID must match the Consumer complaint form exactly. Correct the civil record first if they differ."
+            },
+            {
+              "title": "Leave with a stamped receipt",
+              "body": "Ask the clerk to stamp the Consumer complaint receipt before you leave Brussels. Photograph it only after the stamp is on the paper."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "minister-of-justice-and-the-north-sea",
+      "name": "Minister of Justice and the North Sea",
+      "description": "Annelies Verlinden holds justice and the North Sea, one portfolio because the coast is a federal file.",
+      "icon": "Anchor",
+      "accent": "#0369A1",
+      "services": [
+        {
+          "name": "Criminal record extract",
+          "description": "Criminal record extract is filed with Minister of Justice and the North Sea. Annelies Verlinden holds justice and the North Sea, one portfolio because the coast is a federal file."
+        },
+        {
+          "name": "North Sea permit",
+          "description": "North Sea permit is filed with Minister of Justice and the North Sea. Annelies Verlinden holds justice and the North Sea, one portfolio because the coast is a federal file."
+        },
+        {
+          "name": "Notary copy",
+          "description": "Notary copy is filed with Minister of Justice and the North Sea. Annelies Verlinden holds justice and the North Sea, one portfolio because the coast is a federal file."
+        }
+      ],
+      "commonIssues": [
+        "The Belgian eID spelling does not match the Criminal record extract file, so Minister of Justice and the North Sea sends the applicant back.",
+        "North Sea permit slots in Brussels fill first, while the district counter for the same file is only open on published mornings.",
+        "A payment receipt for Notary copy was issued without the stamp Minister of Justice and the North Sea requires before the file can move."
+      ],
+      "documentTips": [
+        "Bring the original Belgian eID. Minister of Justice and the North Sea will not open a Criminal record extract file from a phone photo alone.",
+        "Keep the stamped receipt for North Sea permit with the Belgian eID until Minister of Justice and the North Sea marks the request closed."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Criminal record extract",
+          "steps": [
+            {
+              "title": "Confirm you are in the right queue for Criminal record extract",
+              "body": "Annelies Verlinden holds justice and the North Sea, one portfolio because the coast is a federal file. Start at the desk named on the receipt, not a neighbouring directorate."
+            },
+            {
+              "title": "Match the Belgian eID to the form",
+              "body": "The name and number on the Belgian eID must match the Criminal record extract form exactly. Correct the civil record first if they differ."
+            },
+            {
+              "title": "Leave with a stamped receipt",
+              "body": "Ask the clerk to stamp the Criminal record extract receipt before you leave Brussels. Photograph it only after the stamp is on the paper."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
